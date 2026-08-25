@@ -109,3 +109,5 @@ k6 run k6-load-test.js
 - Analytics is backed by Postgres (mock OLAP). Ideally ClickHouse.
 - No auth yet — would add JWT + Spring Security before going live.
 - Single Kafka broker, replication factor 1. Not prod-ready obviously.
+
+<!-- test change for PR review assistant testing -->
